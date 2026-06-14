@@ -76,7 +76,7 @@ def processes() -> None:
     _con.print(t)
 
 
-@app.command()
+@app.command("analyze")
 def analyze_cmd(
     cluster: str        = typer.Argument(help="Atlas cluster name"),
     process_id: Optional[str] = typer.Option(None, "--process", "-p",
